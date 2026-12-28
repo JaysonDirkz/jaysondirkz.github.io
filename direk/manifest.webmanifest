@@ -1,0 +1,17 @@
+{
+ "name": "Direk",
+ "short_name": "Direk",
+ "lang": "nl",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#1b1d22",
+ "theme_color": "#272a31",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
