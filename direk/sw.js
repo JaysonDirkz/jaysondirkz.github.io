@@ -1,6 +1,6 @@
 // De offline-kopie van de editor op een website. tools/build_web.py vult de versie in: verandert de pagina, dan verandert dit bestand, en haalt de
 // browser alles opnieuw op. Alleen de eigen bestanden komen hierlangs; andere pagina's in dezelfde map blijven gewoon van de website komen.
-const CACHE = "direk-d337fd442b09", FILES = ["index.html", "manifest.webmanifest", "icon.svg"], at = (f) => new URL(f, registration.scope).href;
+const CACHE = "direk-daf2ee623880", FILES = ["index.html", "manifest.webmanifest", "icon.svg"], at = (f) => new URL(f, registration.scope).href;
 self.addEventListener("install", (e) => e.waitUntil((async () => {
   await (await caches.open(CACHE)).addAll(FILES.map((f) => new Request(at(f), { cache: "reload" })));
   await self.skipWaiting();
