@@ -1,7 +1,7 @@
 {
  "name": "Direk",
  "short_name": "Direk",
- "lang": "nl",
+ "lang": "en",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
